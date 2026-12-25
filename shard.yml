@@ -1,0 +1,10 @@
+name: ara4177
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Senior Pet Care Caregiver — Daily-care assistant for senior pet care with a checklist, notes and warning signs (ARA 4177, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4177:
+    main: src/main.cr
